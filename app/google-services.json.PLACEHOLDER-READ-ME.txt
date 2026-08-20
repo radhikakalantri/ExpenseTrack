@@ -1,0 +1,22 @@
+This file is a placeholder. The build WILL FAIL until you replace it.
+
+To get your real google-services.json:
+
+1. Go to https://console.firebase.google.com and create a project (or use an existing one).
+2. In the project, click "Add app" -> Android.
+3. Enter this app's package name exactly: com.example.expensetracker
+4. Download the google-services.json file it generates.
+5. Replace this file (app/google-services.json) with the downloaded one.
+6. In the Firebase Console, go to Authentication -> Sign-in method -> enable "Phone".
+7. Still in the Firebase Console, go to Project Settings -> Your apps -> add your
+   app's SHA-1 (and ideally SHA-256) signing fingerprint. Get it by running,
+   from the project root:
+       ./gradlew signingReport
+   and copying the SHA1 line under the "debug" variant while developing.
+8. (Optional but recommended for testing without real SMS) In Authentication ->
+   Sign-in method -> Phone -> "Phone numbers for testing", add a test number
+   with a fixed code (e.g. +15555550100 / 123456) so you can log in on an
+   emulator without a real SIM or SMS delivery.
+
+See the project README.md for more context on why this file is needed and
+what it's used for.
